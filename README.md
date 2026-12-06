@@ -42,11 +42,14 @@ If you have locked, multi-page, or scanned bank statement PDFs (Chase, Bank of A
 
 ## Bank Reconciliation & Statement Guides
 
-If you are reconciling monthly statements in Excel or converting locked bank PDFs into CSV format, check out these step-by-step guides and format breakdowns:
+If you are reconciling monthly statements in Excel or converting locked bank PDFs into CSV format, check out these step-by-step guides and format breakdowns.
 
-- **Excel Reconciliation Workflow:** [How to Do Bank Statement Reconciliation in Excel](https://www.clearrow.pro/blog/bank-statement-reconciliation-in-excel)
-- **UK Banks:** [Barclays Bank Statement to CSV](https://clearrow.pro) | [NatWest Bank Statement to CSV](https://clearrow.pro) | [Starling Bank Statement to CSV](https://clearrow.pro) | [Monzo Statement to CSV](https://clearrow.pro)
-- **US & India Banks:** [Chase Bank Statement to CSV](https://clearrow.pro) | [Capital One Statement to Excel](https://clearrow.pro) | [HDFC Bank Statement to Excel](https://www.clearrow.pro/hdfc-bank-statement-to-excel) | [SBI Bank Statement to Excel](https://clearrow.pro)
+- **Excel Reconciliation Workflow**  
+  [How to Do Bank Statement Reconciliation in Excel](https://www.clearrow.pro/blog/bank-statement-reconciliation-in-excel)
+- **UK Banks**  
+  [Barclays Bank Statement to CSV](https://www.clearrow.pro/barclays-bank-statement-to-csv) | [NatWest Bank Statement to CSV](https://www.clearrow.pro/natwest-bank-statement-to-csv) | [Starling Bank Statement to CSV](https://www.clearrow.pro/starling-bank-statement-to-csv) | [Monzo Statement to CSV](https://www.clearrow.pro/monzo-statement-to-csv)
+- **US & India Banks**  
+  [Chase Bank Statement to CSV](https://www.clearrow.pro/chase-bank-statement-to-csv) | [Capital One Statement to Excel](https://www.clearrow.pro/capital-one-statement-to-csv) | [HDFC Bank Statement to Excel](https://www.clearrow.pro/hdfc-bank-statement-to-excel) | [SBI Bank Statement to Excel](https://www.clearrow.pro/sbi-bank-statement-to-excel)
 
 
 ## License
