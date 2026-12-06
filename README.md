@@ -40,6 +40,15 @@ If you have locked, multi-page, or scanned bank statement PDFs (Chase, Bank of A
 - **Privacy First:** Source PDFs are processed over HTTPS and deleted immediately with zero file retention.
 - **Bank Guides Directory:** [Browse 30+ Bank & Accounting Import Guides](https://clearrow.pro/guides)
 
+## Bank Reconciliation & Statement Guides
+
+If you are reconciling monthly statements in Excel or converting locked bank PDFs into CSV format, check out these step-by-step guides and format breakdowns:
+
+- **Excel Reconciliation Workflow:** [How to Do Bank Statement Reconciliation in Excel](https://www.clearrow.pro/blog/bank-statement-reconciliation-in-excel)
+- **UK Banks:** [Barclays Bank Statement to CSV](https://clearrow.pro) | [NatWest Bank Statement to CSV](https://clearrow.pro) | [Starling Bank Statement to CSV](https://clearrow.pro) | [Monzo Statement to CSV](https://clearrow.pro)
+- **US & India Banks:** [Chase Bank Statement to CSV](https://clearrow.pro) | [Capital One Statement to Excel](https://clearrow.pro) | [HDFC Bank Statement to Excel](https://www.clearrow.pro/hdfc-bank-statement-to-excel) | [SBI Bank Statement to Excel](https://clearrow.pro)
+
+
 ## License
 
 MIT License — Free to use for bookkeepers, accountants, and developers.
